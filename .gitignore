@@ -1,0 +1,19 @@
+# credentials / personal config
+.env
+
+# runtime artifacts
+.state.json
+check.log
+shots/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
